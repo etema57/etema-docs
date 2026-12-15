@@ -1,0 +1,24 @@
+# ETEMA Docs (llms.txt)
+
+> Официальная открытая документация билетной платформы ETEMA (https://etema.ru) для организаторов мероприятий, площадок и разработчиков интеграций.
+
+## Основные ресурсы
+
+- Витрина билетов: https://etema.ru
+- Подключение организаторов: https://partner.etema.ru
+- Личный кабинет организатора: https://admin.etema.ru
+- Приложение контроля входа: https://scan.etema.ru
+- Файл llms.txt основного сайта: https://etema.ru/llms.txt
+- Контакт для организаторов: ask@etema.ru
+- Поддержка покупателей: support@etema.ru
+
+## Документация в этом репозитории
+
+- [README.md](README.md): обзор возможностей платформы ETEMA (70+ городов РФ, Пушкинская карта, ЕАИС, 54-ФЗ, 193-ФЗ, схемы залов, виджеты, сканер).
+- [docs/organizer-guide.md](docs/organizer-guide.md): этапы подключения, формы сотрудничества (ООО, ИП, самозанятые, физлица), 54-ФЗ, Пушкинская карта, ЕАИС.
+- [docs/widget.md](docs/widget.md): маршруты виджета (`widget.etema.ru`), подборки Тур / Площадка / Город, рекомендации по выбору формата.
+- [docs/analytics.md](docs/analytics.md): подключение Яндекс.Метрики к виджету, цель `bySuccess`, события `window.dataLayer` (`ecommerce.add`, `remove`, `purchase`).
+- [docs/scanner.md](docs/scanner.md): контроль входа `scan.etema.ru`, авто-чекин, внешние USB/Bluetooth-сканеры, автоматическое гашение билетов Пушкинской карты.
+- [docs/returns-193fz.md](docs/returns-193fz.md): таблица возврата билетов по ст. 52.1 Основ законодательства РФ о культуре (193-ФЗ), условия для организаторов и покупателей.
+- [docs/faq-organizers.md](docs/faq-organizers.md): ответы на частые вопросы организаторов.
+- [examples/widget-links.html](examples/widget-links.html): готовые HTML-примеры кнопок и ссылок с UTM-метками и прямой SEO-ссылкой.
